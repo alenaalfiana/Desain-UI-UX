@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>CV - Alena Alfiana</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      background: #f9fafc;
+      color: #333;
+      line-height: 1.6;
+    }
+
+    header {
+      background: linear-gradient(135deg, #7f7fd5, #86a8e7, #91eae4);
+      color: white;
+      text-align: center;
+      padding: 40px 20px 60px;
+      border-bottom-left-radius: 40px;
+      border-bottom-right-radius: 40px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+      position: relative;
+    }
+
+    .profile-photo {
+      width: 140px;
+      height: 140px;
+      border-radius: 50%;
+      border: 4px solid #fff;
+      object-fit: cover;
+      margin-bottom: 15px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+    }
+
+    header h1 {
+      margin: 10px 0 5px;
+      font-size: 2.2rem;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      font-size: 1.1rem;
+      margin-top: 10px;
+    }
+
+    main {
+      max-width: 900px;
+      margin: 30px auto;
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    }
+
+    section {
+      margin-bottom: 35px;
+    }
+
+    h2 {
+      border-left: 6px solid #7f7fd5;
+      padding-left: 10px;
+      font-size: 1.5rem;
+      margin-bottom: 15px;
+      color: #444;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    .contact {
+      text-align: center;
+      margin-top: 10px;
+    }
+
+    .contact a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 8px;
+      font-weight: 500;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+    .skills-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .skill-item {
+      background: #f0f3fa;
+      padding: 8px 14px;
+      border-radius: 8px;
+      font-size: 0.95rem;
+      color: #333;
+      box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+    }
+
+    .experience, .education, .certification, .hobbies {
+      line-height: 1.7;
+    }
+
+    footer {
+      text-align: center;
+      padding: 20px;
+      font-size: 0.9rem;
+      color: #888;
+      margin-top: 30px;
+    }
+
+    @media (max-width: 600px) {
+      header h1 {
+        font-size: 1.8rem;
+      }
+      main {
+        padding: 20px;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <!-- Ganti nama file foto sesuai file kamu -->
+    <img src="image/foto-profil.png" alt="Foto Profil Alena Alfiana" class="profile-photo">
+    <h1>Alena Alfiana</h1>
+    <p>Lulusan Pengembangan Perangkat Lunak & Gim | Web Developer | Edu-Tech Enthusiast</p>
+    <div class="contact">
+      <p>📍 Kota Depok, Jawa Barat | 📞 +62 877-8532-6101</p>
+      <p>✉️ <a href="mailto:alenaalfiana23@gmail.com">alenaalfiana23@gmail.com</a></p>
+      <a href="https://linkedin.com/in/alena-alfiana/" target="_blank">LinkedIn</a> |
+      <a href="https://github.com/alenaalfiana/" target="_blank">GitHub</a>
+    </div>
+  </header>
+
+  <main>
+    <section>
+      <h2>Profil Singkat</h2>
+      <p>Lulusan jurusan Pengembangan Perangkat Lunak dan Gim dari SMK Informatika Utama. Memiliki pengalaman magang selama 3 bulan sebagai Edu-Tech Developer dengan fokus pada pengembangan proyek dan modul pembelajaran block-based coding serta kegiatan mentoring. Antusias dalam bidang teknologi informasi, khususnya pengembangan aplikasi berbasis web dan desain grafis. Memiliki semangat belajar tinggi, mampu bekerja dalam tim, dan siap berkontribusi di bidang pendidikan dan pelatihan.</p>
+    </section>
+
+    <section>
+      <h2>Keahlian</h2>
+      <h3>Hard Skill</h3>
+      <div class="skills-list">
+        <div class="skill-item">Laravel</div>
+        <div class="skill-item">PHP & JavaScript</div>
+        <div class="skill-item">CSS & Bootstrap</div>
+        <div class="skill-item">Figma (UI/UX)</div>
+        <div class="skill-item">Canva</div>
+        <div class="skill-item">Capcut / Alight Motion</div>
+        <div class="skill-item">IbisPaint & Ilustrasi Manual</div>
+        <div class="skill-item">Bahasa Inggris (Intermediate)</div>
+      </div>
+      <br>
+      <h3>Soft Skill</h3>
+      <ul>
+        <li>Komunikatif & kerja tim</li>
+        <li>Terampil presentasi</li>
+        <li>Adaptif dan fleksibel</li>
+        <li>Kreatif & inovatif</li>
+        <li>Berpengalaman sebagai mentor</li>
+      </ul>
+    </section>
+
+    <section class="experience">
+      <h2>Pengalaman</h2>
+      <p><b>Juli - September 2024 | Ujian Kompetensi Keahlian</b><br>
+      Membuat aplikasi PPDB SMK Informatika Utama berbasis data lapangan dan wawancara dengan panitia. Merancang tabel, relasi, flowchart, dan tampilan aplikasi dengan fitur efisien.</p>
+
+      <p><b>Juli - September 2024 | Magang Edu-Tech Developer (PT Anagata Sisedu Nusantara)</b><br>
+      Merancang dan membuat aplikasi manajemen kantor berbasis web (Laravel 8, MySQL). Membuat modul pembelajaran Scratch & Web, serta menjadi mentor dalam pelatihan guru dan siswa.</p>
+
+      <p><b>Februari – Maret 2024 | Bootcamp Project</b><br>
+      Merancang aplikasi pendaftaran kursus & pelatihan IT mulai dari desain database hingga UI yang user-friendly, serta menyusun dokumentasi lengkap.</p>
+    </section>
+
+    <section class="education">
+      <h2>Pendidikan</h2>
+      <p><b>2022 - 2025 | SMK Informatika Utama</b><br>
+      Jurusan Pengembangan Perangkat Lunak dan Gim — Rata-rata: 87,00</p>
+
+      <p><b>2019 - 2022 | SMP Utama</b><br>
+      Lulusan Terbaik Angkatan ke-17 — Rata-rata: 86,15</p>
+    </section>
+
+    <section class="certification">
+      <h2>Sertifikasi</h2>
+      <ul>
+        <li>2025 — Kompeten di Bidang Web Developer (BNSP)</li>
+        <li>2024 — Junior Web Developer (BNSP)</li>
+        <li>2024 — TOEIC Score: 680</li>
+        <li>2023 — Operator Komputer Muda (BNSP)</li>
+      </ul>
+    </section>
+
+    <section class="hobbies">
+      <h2>Hobi</h2>
+      <p>Menggambar, Editing Gambar/Video, Mendengarkan Musik, Bermain Game Berbahasa Inggris, Fotografi, dan Menulis.</p>
+    </section>
+  </main>
+
+  <footer>
+    © 2025 | Alena Alfiana
+  </footer>
+</body>
+</html>
