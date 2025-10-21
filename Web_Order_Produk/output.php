@@ -1,6 +1,5 @@
 <?php
 if ($_SERVER["REQUEST_METHOD"] == "POST") {
-  // Ambil dan sanitasi semua data dari form
   $title = isset($_POST['title']) ? htmlspecialchars($_POST['title']) : '';
   $description = isset($_POST['description']) ? htmlspecialchars($_POST['description']) : '';
   $accountNumber = isset($_POST['account-number']) ? htmlspecialchars($_POST['account-number']) : '';
@@ -10,7 +9,6 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
   $email = isset($_POST['email']) ? htmlspecialchars($_POST['email']) : '';
   $imageData = isset($_POST['imageData']) ? $_POST['imageData'] : '';
   
-  // Cek checkbox
   $sendMobile = isset($_POST['send-mobile']) ? 'checked' : '';
   $sendEmail = isset($_POST['send-email']) ? 'checked' : '';
 ?>
@@ -42,17 +40,6 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 <span>No Image</span>
               <?php endif; ?>
             </div>
-            <label class="upload-btn">
-              Upload Picture
-              <input
-                type="file"
-                id="imageInput"
-                name="image"
-                accept="image/*"
-                hidden
-                disabled
-              />
-            </label>
           </div>
         </div>
 
