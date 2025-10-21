@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Profile Page - Alena Alfiana</title>
+    <link rel="stylesheet" href="assets/css/style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header>
+        <div class="profile-left">
+          <img src="img/icon.jpg" alt="Foto Diri" />
+          <div class="profile-info">
+            <h2>Sakyoiui .𖥔 ݁ ˖</h2>
+            <p style="font-size: 15px">
+              ✦ Instagram :
+              <a href="https://share.google/bIFSjNYz80YEqmzog">sakyoiui</a>
+            </p>
+            <p style="font-size: 15px">
+              ✦ Tiktok :
+              <a href="https://share.google/900PwuJp0acQn8Uun">sakyoiui</a>
+            </p>
+            <p style="font-size: 15px">
+              ✦ Youtube :
+              <a href="https://share.google/wyAKpvONxAwuqxWux">sakyoiui</a>
+            </p>
+            <p style="font-size: 15px">
+              Email: <a href="mailto:sakyoiui@gmail.com">sakyoiui@gmail.com</a>
+            </p>
+          </div>
+        </div>
+        <div class="categories">
+          <h3>Categories</h3>
+          <p>Ilustrator</p>
+          <p>Artist</p>
+          <p>Programmer</p>
+          <p>Witch</p>
+        </div>
+      </header>
+
+      <hr />
+
+      <section>
+        <p
+          style="
+            text-align: justify;
+            line-height: 1.6;
+            font-size: 16px;
+            color: #333;
+            max-width: 800px;
+            margin: 20px auto;
+            font-family: 'Poppins', sans-serif;
+          "
+        >
+          Heyya! I'm just an ordinary person that falls in love with fictional
+          characters so much. Otaku-girl with a big dream for the future. Love
+          games, especially rhythm genres. Really likes torturing herself with
+          'Drawing' and dreams of destroying AI for stealing masterpieces from
+          humans.
+        </p>
+      </section>
+
+      <div class="bottom-section">
+        <div class="media-area">
+          <video autoplay muted loop>
+            <source src="video/animation.mp4" type="video/mp4" />
+            Browser anda tidak mendukung video.
+          </video>
+        </div>
+
+        <div class="attachments">
+          <div style="display: flex; justify-content: center; gap: 5px">
+            <img
+              src="img/img1.jpg"
+              alt="Foto 1"
+              style="
+                width: 120px;
+                height: 120px;
+                object-fit: cover;
+                aspect-ratio: 1/1;
+                border: 1px solid #ccc;
+                border-radius: 6px;
+              "
+            />
+            <img
+              src="img/img2.jpg"
+              alt="Foto 2"
+              style="
+                width: 120px;
+                height: 120px;
+                object-fit: cover;
+                aspect-ratio: 1/1;
+                border: 1px solid #ccc;
+                border-radius: 6px;
+              "
+            />
+            <img
+              src="img/img3.jpg"
+              alt="Foto 3"
+              style="
+                width: 120px;
+                height: 120px;
+                object-fit: cover;
+                aspect-ratio: 1/1;
+                border: 1px solid #ccc;
+                border-radius: 6px;
+              "
+            />
+          </div>
+
+          <h4>Praktikum UI/UX</h4>
+          <div class="attachment-list">
+            <a data-src="Web_Curicullum_Vitae_Simpel/index.html"
+              >Praktikum - Curicullum Vitae</a
+            >
+            <a data-src="Web_E_Commerce_Simpel/index.html"
+              >Praktikum - E-Commerce</a
+            >
+            <a data-src="Web_Order_Pizza/index.html"
+              >Praktikum - Web Order Pizza</a
+            >
+            <a data-src="Web_Order_Produk/index.html"
+              >Praktikum - Web Order Produk</a
+            >
+          </div>
+        </div>
+      </div>
+
+      <hr />
+
+      <section>
+        <div class="praktikum-viewer" id="praktikumViewer">
+          <iframe id="praktikumFrame"></iframe>
+        </div>
+      </section>
+    </div>
+
+    <script>
+      const praktikumLinks = document.querySelectorAll(".attachment-list a");
+      const praktikumViewer = document.getElementById("praktikumViewer");
+      const praktikumFrame = document.getElementById("praktikumFrame");
+
+      praktikumLinks.forEach((link) => {
+        link.addEventListener("click", () => {
+          const src = link.getAttribute("data-src");
+          praktikumFrame.src = src;
+          praktikumViewer.style.display = "block";
+          praktikumViewer.scrollIntoView({ behavior: "smooth" });
+        });
+      });
+    </script>
+  </body>
+</html>

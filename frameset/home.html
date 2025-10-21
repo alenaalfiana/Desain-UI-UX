@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <title>Layouting Menggunakan Iframe</title>
+  </head>
+
+  <frameset rows="100, *, 50">
+    <frame src="header.html" />
+
+    <frameset cols="10, *">
+      <frame src="menu.html" />
+      <frame src="content1.html" name="showFrame" />
+      <frame src="content2.html" name="showFrame" />
+    </frameset>
+
+    <frame src="footer.html" />
+  </frameset>
+</html>
