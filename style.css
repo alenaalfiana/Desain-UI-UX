@@ -1,0 +1,160 @@
+/* === STYLE UNTUK HALAMAN BURUNG PERKUTUT JAWA === */
+body {
+  font-family: "Verdana", sans-serif;
+  background-color: #f9f2d9;
+  margin: 0;
+  padding: 0 10%;
+  text-align: justify;
+}
+
+/*  header  */
+#header {
+  background-color: #deb887;
+  text-align: center;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+#header h1 {
+  color: darkblue;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+blockquote {
+  background-color: #fed700;
+  font-size: 14px;
+  margin: 10px auto;
+  padding: 10px;
+  width: 70%;
+}
+
+#quote {
+  display: block;
+  margin-top: 5px;
+  text-align: right;
+  color: brown;
+  font-weight: bold;
+}
+
+/* navigasi */
+ul {
+  list-style: none;
+  padding: 0;
+  text-align: center;
+  border-radius: 5px;
+  margin: 15px auto;
+  width: 70%;
+}
+
+ul li {
+  display: inline-block;
+  margin: 5px 15px;
+}
+
+ul li a {
+  text-decoration: none;
+  color: #00008b;
+  font-weight: bold;
+}
+
+/* gambar utama */
+.gambar {
+  text-align: center;
+  margin: 10px auto;
+}
+
+.gambar img {
+  width: 200px;
+  height: 150px;
+  margin: 0 5px;
+}
+
+/* isi artikel */
+.isi {
+  background-color: #fff6e0;
+  padding: 15px;
+  border-radius: 10px;
+  margin: 10px auto;
+  line-height: 1.6;
+}
+
+.isi .jawa {
+  color: darkblue;
+  font-weight: bold;
+}
+
+/* P1 */
+.isi p:first-letter {
+  font-size: 35px;
+  font-weight: bold;
+  color: blue;
+}
+
+/* profil */
+#profil, #beternak {
+  background-color: #fff;
+  border: 2px solid #f3c13a;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 20px;
+}
+
+#profil h3, #beternak h3 {
+  color: darkblue;
+  text-align: center;
+  text-decoration: underline;
+}
+
+/* gambar 4 burung */
+.koleksi {
+  text-align: center;
+  margin: 20px auto;
+}
+
+.koleksi img {
+  width: 120px;
+  height: 100px;
+  margin: 5px;
+}
+
+/* promo */
+.promo {
+  background-color: #ffe9a6;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 20px 0;
+  text-align: center;
+}
+
+.promo h2 {
+  color: darkblue;
+  font-size: 18px;
+}
+
+.promo h3 {
+  color: brown;
+}
+
+.promo strong {
+  color: red;
+  font-size: 18px;
+}
+
+#Wa {
+  color: green;
+  font-weight: bold;
+}
+
+.promo ol {
+  list-style: upper-roman;
+  padding: 0;
+  text-align: center;
+}
+
+.promo a {
+  text-decoration: none;
+  color: blue;
+}
+
