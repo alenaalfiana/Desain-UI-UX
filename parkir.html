@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menghitung Biaya Parkir</title>
+</head>
+<body>
+    <h2>Program Menghitung Biaya Parkir</h2>
+    <h4>Biaya 2 jam pertama = Rp 3.000 <br> Per jam berikutnya = Rp 1.000</h4>
+
+    <label for="jamMasuk">Jam Masuk :</label>
+    <input type="number" id="jamMasuk" onkeyup="hitungParkir()"> 
+    <br><br>
+
+    <label for="jamKeluar">Jam Keluar :</label>
+    <input type="number" id="jamKeluar" onkeyup="hitungParkir()">
+    <br><br>
+
+    <span id="hasil"></span>
+    <br><br>
+</body>
+</html>
+
+    <script>
+        function hitungParkir() {
+            let jamMasuk = document.getElementById("jamMasuk").value;
+            let jamKeluar = document.getElementById("jamKeluar").value;
+            let hasil = document.getElementById("hasil");
+
+            if (jamMasuk === "" || jamKeluar === "") {
+                hasil.innerHTML = "";
+                return;
+            }
+
+            let lama = jamKeluar - jamMasuk;
+            let biaya = 0;
+
+            if (lama <= 2) {
+                biaya = 3000;
+            } else {
+                biaya = 3000 + (lama - 2) * 1000;
+            }
+
+            hasil.innerHTML = 
+                "Lama Parkir: " + lama + " jam<br>" +
+                "Total Biaya: Rp " + biaya.toLocaleString("id-ID");
+        }
+    </script>
