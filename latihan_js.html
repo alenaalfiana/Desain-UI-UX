@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Javascript</title>
+    <script>
+        window.onload = function() {
+            let buahs = ["Mangga", "Apel", "Pisang", "Jeruk"];
+            let select_buah = document.getElementById("select_buah");
+
+            for (let idx in buahs) {
+                console.log("Buah ke - " + idx + " adalah " + buahs[idx]);
+                let option = document.createElement("option");
+                option.value = buahs[idx];
+                option.text = buahs[idx];
+                select_buah.appendChild(option);
+            }
+        };
+    </script>
+</head>
+<body>
+    <h3>Pilih Buah:</h3>
+    <select id="select_buah"></select>
+</body>
+</html>

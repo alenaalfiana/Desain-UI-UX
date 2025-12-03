@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <title>Kurs Rupiah</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 60%;
+        }
+        td, th {
+            border: 1px solid #666;
+            padding: 8px;
+        }
+        input {
+            width: 95%;
+            padding: 5px;
+        }
+        select {
+            width: 100%;
+            padding: 5px;
+            border: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<h3>Kurs Rupiah - Mata Uang Asing</h3>
+
+<table>
+    <tr>
+        <th>Masukkan Nilai</th>
+        <th>Valas</th>
+        <th>Nilai Rupiah</th>
+    </tr>
+    <tr>
+        <td><input type="number" id="nilaiAsing" oninput="hitungKurs()"></td>
+
+        <td>
+            <select id="valas" onchange="hitungKurs()">
+                <option value="">-- Pilih Mata Uang --</option>
+                <option value="9915">Dollar US</option>
+                <option value="13472">Dollar Singapore</option>
+                <option value="874">Ringgit Malaysia</option>
+                <option value="120">Yen Jepang</option>
+                <option value="15888">Euro</option>
+                <option value="3592">Riyal Arab Saudi</option>
+            </select>
+        </td>
+
+        <td><input type="text" id="hasil" readonly></td>
+    </tr>
+</table>
+
+<script>
+function hitungKurs() {
+    let nilai = document.getElementById("nilaiAsing").value;
+    let kurs = document.getElementById("valas").value;
+
+    if (nilai !== "" && kurs !== "") {
+        let hasil = nilai * kurs;
+        document.getElementById("hasil").value = hasil.toLocaleString('id-ID');
+    } else {
+        document.getElementById("hasil").value = "";
+    }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Belajar Javascript OOP</title>
+    <script>
+        let nilaisiswa = {
+            nim: "012345",
+            nama: "Ahmad Fikri",
+            Matakuliah: "Desain UI/UX",
+            nilai: 85,
+            hasil: function() {
+                if (this.nilai >= 65) {
+                    return "Lulus";
+                } else {
+                    return "Tidak Lulus";
+                }
+            }
+        };
+
+        console.log("Nama: " + nilaisiswa.nama);
+        console.log("Nilai: " + nilaisiswa.nilai);
+        console.log("Keterangan: " + nilaisiswa.hasil());
+    </script>
+</head>
+<body>
+</body>
+</html>

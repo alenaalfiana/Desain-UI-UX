@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chatbox Sederhana</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            padding: 20px;
+        }
+        
+        #chatContainer {
+            border: 1px solid #ccc;
+            width: 500px;
+            height: 400px;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        #chatMessages {
+            flex: 1;
+            padding: 10px;
+            overflow-y: auto;
+            border-bottom: 1px solid #ccc;
+        }
+        
+        .message {
+            margin-bottom: 10px;
+        }
+        
+        #inputContainer {
+            display: flex;
+            padding: 10px;
+        }
+        
+        #messageInput {
+            flex: 1;
+            padding: 5px;
+            border: 1px solid #ccc;
+        }
+        
+        #sendButton {
+            padding: 5px 15px;
+            margin-left: 5px;
+            border: 1px solid #ccc;
+            background: #f0f0f0;
+            cursor: pointer;
+        }
+        
+        #sendButton:hover {
+            background: #e0e0e0;
+        }
+    </style>
+</head>
+<body>
+    <div id="chatContainer">
+        <div id="chatMessages"></div>
+        <div id="inputContainer">
+            <input type="text" id="messageInput" placeholder="Tulis pesan...">
+            <button id="sendButton">Kirim</button>
+        </div>
+    </div>
+
+    <script>
+        const chatMessages = document.getElementById('chatMessages');
+        const messageInput = document.getElementById('messageInput');
+        const sendButton = document.getElementById('sendButton');
+        
+        function addMessage(text) {
+            const messageDiv = document.createElement('div');
+            messageDiv.className = 'message';
+            messageDiv.textContent = text;
+            chatMessages.appendChild(messageDiv);
+            chatMessages.scrollTop = chatMessages.scrollHeight;
+        }
+        
+        function sendMessage() {
+            const text = messageInput.value.trim();
+            if (text) {
+                addMessage(text);
+                messageInput.value = '';
+            }
+        }
+        
+        sendButton.addEventListener('click', sendMessage);
+        
+        messageInput.addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        });
+    </script>
+</body>
+</html>

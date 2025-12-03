@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Picker</title>
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+      }
+
+      body {
+        font-family: Arial, sans-serif;
+        padding: 20px;
+      }
+
+      #container {
+        max-width: 600px;
+      }
+
+      select {
+        padding: 5px;
+        margin-bottom: 20px;
+        width: 200px;
+      }
+
+      #imageDisplay {
+        border: 1px solid #ccc;
+        min-height: 400px;
+        padding: 10px;
+        margin-bottom: 20px;
+      }
+
+      #imageDisplay img {
+        max-width: 100%;
+        height: auto;
+      }
+
+      #alertBox {
+        border: 1px solid #ccc;
+        padding: 15px;
+        background: #f9f9f9;
+        display: none;
+      }
+
+      #fileName {
+        font-weight: bold;
+        margin-top: 10px;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="container">
+      <select id="imageSelect">
+        <option value="">Pilih Gambar</option>
+        <option value="bison">Bison</option>
+        <option value="gajah">Gajah</option>
+        <option value="harimau">Harimau</option>
+        <option value="singa">Singa</option>
+        <option value="zebra">Zebra</option>
+        <option value="kucing">Kucing</option>
+        <option value="anjing">Anjing</option>
+      </select>
+
+      <div id="imageDisplay"></div>
+
+      <div id="alertBox">
+        <p id="fileName"></p>
+      </div>
+    </div>
+
+    <script>
+      const imageSelect = document.getElementById("imageSelect");
+      const imageDisplay = document.getElementById("imageDisplay");
+      const alertBox = document.getElementById("alertBox");
+      const fileName = document.getElementById("fileName");
+
+      const images = {
+        bison: "img/bison.jpg",
+        gajah: "img/gajah.jpg",
+        harimau: "img/harimau.jpg",
+        singa: "img/singa.jpg",
+        zebra: "img/zebra.jpg",
+        kucing: "img/kucing.jpg",
+        anjing: "img/anjing.jpg",
+      };
+
+      imageSelect.addEventListener("change", function () {
+        const selected = this.value;
+
+        if (selected) {
+          const file = images[selected];
+
+          imageDisplay.innerHTML = `<img src="${file}" alt="${selected}">`;
+
+          const filenameOnly = file.split("/").pop(); // dapatkan nama file saja
+
+          alert("Nama file gambar: " + filenameOnly);
+
+          fileName.textContent = "Nama file: " + filenameOnly;
+          alertBox.style.display = "block";
+        } else {
+          imageDisplay.innerHTML = "";
+          alertBox.style.display = "none";
+        }
+      });
+    </script>
+  </body>
+</html>
