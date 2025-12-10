@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Create Seminar</title>
+    <link
+      rel="stylesheet"
+      href="./node_modules/bootstrap/dist/css/bootstrap.min.css"
+    />
+        <style>
+      .carousel-item img {
+        height: 400px;
+        object-fit: cover;
+      }
+
+      .card-img-top {
+        height: 200px;
+        object-fit: cover;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-light border-bottom">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">
+          <img src="assets/logo.png" alt="Logo" width="50" height="50" />
+        </a>
+
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarSupportedContent"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+          <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" href="index.html">Beranda</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="registrasi.html">Buat Seminar</a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="peserta.html"
+                >Regist Peserta</a
+              >
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="data.html">Data Peserta</a>
+            </li>
+          </ul>
+
+          <form class="d-flex">
+            <input
+              class="form-control me-2"
+              type="search"
+              placeholder="Search"
+            />
+            <button class="btn btn-outline-secondary" type="submit">
+              Search
+            </button>
+          </form>
+        </div>
+      </div>
+    </nav>
+    <!-- / Navbar -->
+
+    <!-- Carousel -->
+    <div id="carouselExample" class="carousel slide">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="assets/1.jpg" class="d-block w-100" />
+        </div>
+        <div class="carousel-item">
+          <img src="assets/2.jpg" class="d-block w-100" />
+        </div>
+        <div class="carousel-item">
+          <img src="assets/3.jpg" class="d-block w-100" />
+        </div>
+        <div class="carousel-item">
+          <img src="assets/4.jpg" class="d-block w-100" />
+        </div>
+      </div>
+      <button
+        class="carousel-control-prev"
+        type="button"
+        data-bs-target="#carouselExample"
+        data-bs-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button
+        class="carousel-control-next"
+        type="button"
+        data-bs-target="#carouselExample"
+        data-bs-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+    <!-- / Carousel -->
+
+    <!-- Card -->
+    <!-- Card -->
+    <div class="container mt-4">
+      <div class="row">
+        <div class="col-md-4">
+          <div class="card">
+            <img src="./assets/c1.jpg" class="card-img-top" />
+            <div class="card-body">
+              <h5 class="card-title">Ikan Badut (Clownfish)</h5>
+              <p class="card-text">
+                Ikan badut hidup di terumbu karang dan terkenal dengan warna
+                oranye cerah. Mereka memiliki hubungan simbiosis dengan anemon
+                laut.
+              </p>
+              <button
+                class="btn btn-primary open-video"
+                data-video="https://www.youtube.com/embed/lgUFkM34R7U"
+              >
+                Lihat Detail
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="./assets/c2.jpg" class="card-img-top" />
+            <div class="card-body">
+              <h5 class="card-title">Ikan Dory (Blue Tang)</h5>
+              <p class="card-text">
+                Blue Tang dikenal dengan warna birunya yang cerah. Spesies ini
+                hidup di perairan tropis dan sangat aktif berenang.
+              </p>
+              <button
+                class="btn btn-primary open-video"
+                data-video="https://www.youtube.com/embed/yfoAzYe_rWo"
+              >
+                Lihat Detail
+              </button>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="card">
+            <img src="./assets/c3.jpg" class="card-img-top" />
+            <div class="card-body">
+              <h5 class="card-title">Terumbu Karang</h5>
+              <p class="card-text">
+                Terumbu karang adalah ekosistem bawah laut yang menjadi rumah
+                bagi ribuan spesies ikan dan biota laut lainnya.
+              </p>
+              <button
+                class="btn btn-primary open-video"
+                data-video="https://www.youtube.com/embed/ai3yBRBxvk4"
+              >
+                Lihat Detail
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <!-- Close Card -->
+    <!-- / Card -->
+
+    <!-- Modal Video -->
+    <!-- Video Modal -->
+    <div class="modal fade" id="videoModal" tabindex="-1">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content">
+          <div class="modal-body p-0">
+            <iframe
+              id="videoFrame"
+              width="100%"
+              height="400"
+              src=""
+              frameborder="0"
+              allow="autoplay; encrypted-media"
+              allowfullscreen
+            >
+            </iframe>
+          </div>
+
+          <div class="modal-footer">
+            <button
+              type="button"
+              class="btn btn-secondary"
+              data-bs-dismiss="modal"
+            >
+              Tutup
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white mt-5">
+      <div class="container py-4">
+        <div class="row">
+          <div class="col-md-4">
+            <h5>Website Seminar Kelautan</h5>
+            <p>
+              Website ini dibuat untuk menyediakan informasi seputar seminar
+              kelautan, registrasi peserta, dan materi edukasi tentang biota
+              laut.
+            </p>
+          </div>
+          <div class="col-md-4">
+            <h5>Kontak</h5>
+            <br />Email: info@seminarkelautan.com <br />Telepon: +62
+            812-3456-7890 <br />Alamat: Jakarta, Indonesia
+          </div>
+        </div>
+
+        <hr class="border-light" />
+
+        <!-- Copy -->
+        <div class="text-center">
+          <p class="mb-0">© 2025 Seminar Kelautan. All Rights Reserved.</p>
+        </div>
+      </div>
+    </footer>
+    <!-- / Footer -->
+
+    <!-- / Modal Video -->
+    <script src="./node_modules/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+      const videoButtons = document.querySelectorAll(".open-video");
+      const videoFrame = document.getElementById("videoFrame");
+      const videoModal = new bootstrap.Modal(
+        document.getElementById("videoModal")
+      );
+
+      videoButtons.forEach((btn) => {
+        btn.addEventListener("click", function () {
+          let videoURL = this.dataset.video + "?autoplay=1";
+          videoFrame.src = videoURL;
+          videoModal.show();
+        });
+      });
+
+      document
+        .getElementById("videoModal")
+        .addEventListener("hidden.bs.modal", function () {
+          videoFrame.src = "";
+        });
+    </script>
+  </body>
+</html>
